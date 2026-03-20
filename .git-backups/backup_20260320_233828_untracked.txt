@@ -1,0 +1,5 @@
+.git-backups/backup_20260320_233828.bundle
+.git-backups/backup_20260320_233828_changes.patch
+.git-backups/backup_20260320_233828_full.tar.gz
+.git-backups/backup_20260320_233828_info.txt
+.git-backups/backup_20260320_233828_untracked.txt
