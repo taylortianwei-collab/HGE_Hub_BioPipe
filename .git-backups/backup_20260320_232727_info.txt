@@ -1,0 +1,13 @@
+备份信息
+========
+备份名称: backup_20260320_232727
+创建时间: 2026-03-20 23:27:27
+当前分支: main
+当前提交: ea4ccdf9429f04db44509b4c037a7749cdac3d1a
+
+文件状态:
+ M .git-push-log.txt
+?? .git-backups/backup_20260320_232727_info.txt
+
+最近的提交:
+ea4ccdf first batch of the project

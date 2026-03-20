@@ -1,0 +1,7 @@
+ M .git-push-log.txt
+?? .git-backups/backup_20260320_232727.bundle
+?? .git-backups/backup_20260320_232727_changes.patch
+?? .git-backups/backup_20260320_232727_full.tar.gz
+?? .git-backups/backup_20260320_232727_info.txt
+?? .git-backups/backup_20260320_232727_status.txt
+?? .git-backups/backup_20260320_232727_untracked.txt
