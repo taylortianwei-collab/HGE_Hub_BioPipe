@@ -1,0 +1,83 @@
+:root {
+  --bp-font-family-base: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --bp-color-text: #0f172a;
+  --bp-color-text-muted: #5b6b82;
+  --bp-color-bg-app: #f5f7fa;
+  --bp-color-bg-card: #ffffff;
+  --bp-color-bg-card-alt: #fbfdff;
+  --bp-color-bg-subtle: #f2f6fb;
+  --bp-color-border: #d9e1eb;
+  --bp-color-border-soft: #e6edf5;
+  --bp-color-brand: #2454d3;
+  --bp-color-brand-strong: #153b9f;
+  --bp-color-brand-soft: #edf3ff;
+  --bp-color-brand-soft-glow: rgba(36, 84, 211, 0.2);
+  --bp-color-brand-border: #8eaefb;
+  --bp-color-brand-border-soft: #c9d9ff;
+  --bp-color-neutral: #475467;
+  --bp-color-neutral-soft: #f2f4f7;
+  --bp-color-neutral-border: #d0d5dd;
+  --bp-color-success: #0f766e;
+  --bp-color-success-soft: #e6fffb;
+  --bp-color-success-border: #8ce3d4;
+  --bp-color-warning: #a15c07;
+  --bp-color-warning-soft: #fff7e6;
+  --bp-color-warning-border: #ffd591;
+  --bp-color-danger: #b42318;
+  --bp-color-danger-soft: #fff1f3;
+  --bp-color-danger-border: #ffc8d0;
+  --bp-color-shell: #0f1f3d;
+  --bp-color-shell-strong: #09142a;
+  --bp-color-shell-soft: #162a50;
+  --bp-color-shell-border: rgba(255, 255, 255, 0.12);
+  --bp-color-shell-text: #f8fbff;
+  --bp-color-shell-text-muted: rgba(248, 251, 255, 0.7);
+  --bp-color-surface-contrast: #ffffff;
+  --bp-shadow-card: 0 18px 48px rgba(15, 23, 42, 0.08);
+  --bp-shadow-card-hover: 0 24px 56px rgba(15, 23, 42, 0.12);
+  --bp-shadow-badge: 0 14px 28px rgba(21, 59, 159, 0.24);
+  --bp-shadow-shell: 0 24px 64px rgba(9, 20, 42, 0.24);
+  --bp-radius-sm: 14px;
+  --bp-radius-md: 20px;
+  --bp-radius-lg: 28px;
+  --bp-space-1: 4px;
+  --bp-space-2: 8px;
+  --bp-space-3: 12px;
+  --bp-space-4: 16px;
+  --bp-space-5: 24px;
+  --bp-space-6: 32px;
+  --bp-card-min-height: 320px;
+  --bp-transition-base: 180ms ease;
+  color: var(--bp-color-text);
+  background: var(--bp-color-bg-app);
+  font-family: var(--bp-font-family-base);
+  font-synthesis: none;
+  line-height: 1.5;
+  font-weight: 400;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100vh;
+  min-width: 320px;
+}
+
+body {
+  background: var(--bp-color-bg-app);
+  color: var(--bp-color-text);
+  font-family: var(--bp-font-family-base);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

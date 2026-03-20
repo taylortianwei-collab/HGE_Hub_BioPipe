@@ -1,0 +1,19 @@
+Django>=4.2
+djangorestframework>=3.14
+psycopg2-binary>=2.9
+django-environ>=0.9
+django-cors-headers>=3.13
+djangorestframework-simplejwt>=1.7
+celery>=5.2
+redis>=5
+gunicorn>=21.2
+
+# Testing
+pytest>=7.0
+pytest-django>=4.5
+factory_boy>=3.2
+Pillow>=10.0
+cryptography>=42
+PyYAML>=6.0
+openpyxl>=3.1
+django-filter>=23.0

@@ -1,0 +1,106 @@
+.analysis-trigger-dialog__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+}
+
+.analysis-trigger-dialog__steps.ant-steps {
+  margin-bottom: var(--bp-space-2);
+}
+
+.analysis-trigger-dialog__section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+}
+
+.analysis-trigger-dialog__muted,
+.analysis-trigger-dialog__upload-hint,
+.analysis-trigger-dialog__summary-copy,
+.analysis-trigger-dialog__empty {
+  color: var(--bp-color-text-muted);
+}
+
+.analysis-trigger-dialog__muted,
+.analysis-trigger-dialog__upload-hint,
+.analysis-trigger-dialog__summary-copy,
+.analysis-trigger-dialog__empty {
+  margin-bottom: 0 !important;
+}
+
+.analysis-trigger-dialog__upload-hint {
+  margin-top: var(--bp-space-3);
+}
+
+.analysis-trigger-dialog__param-block,
+.analysis-trigger-dialog__result,
+.analysis-trigger-dialog__review-card {
+  background: linear-gradient(180deg, var(--bp-color-bg-card) 0%, var(--bp-color-bg-card-alt) 100%);
+  border: 1px solid var(--bp-color-border-soft);
+  border-radius: var(--bp-radius-sm);
+  padding: var(--bp-space-4);
+}
+
+.analysis-trigger-dialog__param-block,
+.analysis-trigger-dialog__review-card,
+.analysis-trigger-dialog__result {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-3);
+}
+
+.analysis-trigger-dialog__param-header,
+.analysis-trigger-dialog__review-header,
+.analysis-trigger-dialog__result-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-1);
+}
+
+.analysis-trigger-dialog__param-grid {
+  display: grid;
+  gap: var(--bp-space-3);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+}
+
+.analysis-trigger-dialog__result {
+  background: var(--bp-color-success-soft);
+  border-color: var(--bp-color-success-border);
+}
+
+.analysis-trigger-dialog__batch-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bp-space-2);
+}
+
+.analysis-trigger-dialog__batch-tag.ant-tag {
+  margin-inline-end: 0;
+}
+
+.analysis-trigger-dialog__footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bp-space-3);
+  justify-content: flex-end;
+  margin-top: var(--bp-space-2);
+}
+
+.analysis-trigger-dialog__footer--between {
+  justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .analysis-trigger-dialog__param-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .analysis-trigger-dialog__footer,
+  .analysis-trigger-dialog__footer--between {
+    justify-content: stretch;
+  }
+
+  .analysis-trigger-dialog__footer .ant-btn {
+    flex: 1;
+  }
+}

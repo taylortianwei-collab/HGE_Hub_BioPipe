@@ -1,0 +1,178 @@
+.notifications-page,
+.notifications-page__hero,
+.notifications-page__hero-copy,
+.notifications-page__summary-grid,
+.notifications-page__list-header,
+.notifications-page__item,
+.notifications-page__item-main,
+.notifications-page__item-copy,
+.notifications-page__item-row,
+.notifications-page__item-actions {
+  display: flex;
+}
+
+.notifications-page,
+.notifications-page__hero-copy,
+.notifications-page__item-copy {
+  flex-direction: column;
+}
+
+.notifications-page {
+  gap: var(--bp-space-5);
+}
+
+.notifications-page__hero {
+  align-items: flex-start;
+  background:
+    radial-gradient(circle at top right, var(--bp-color-brand-soft-glow), transparent 34%),
+    linear-gradient(135deg, var(--bp-color-bg-card) 0%, var(--bp-color-brand-soft) 54%, var(--bp-color-bg-card-alt) 100%);
+  border: 1px solid var(--bp-color-border);
+  border-radius: var(--bp-radius-lg);
+  box-shadow: var(--bp-shadow-card);
+  gap: var(--bp-space-5);
+  justify-content: space-between;
+  padding: var(--bp-space-6);
+}
+
+.notifications-page__hero-copy {
+  gap: var(--bp-space-3);
+  max-width: calc(var(--bp-space-6) * 14);
+}
+
+.notifications-page__hero-title,
+.notifications-page__section-title,
+.notifications-page__item-title {
+  margin: 0 !important;
+}
+
+.notifications-page__hero-subtitle,
+.notifications-page__section-copy,
+.notifications-page__item-message,
+.notifications-page__item-source,
+.notifications-page__item-time {
+  color: var(--bp-color-text-muted);
+  margin-bottom: 0 !important;
+}
+
+.notifications-page__summary-grid {
+  gap: var(--bp-space-4);
+  flex-wrap: wrap;
+}
+
+.notifications-page__summary-card,
+.notifications-page__list-card {
+  background: linear-gradient(180deg, var(--bp-color-bg-card) 0%, var(--bp-color-bg-card-alt) 100%);
+  border: 1px solid var(--bp-color-border) !important;
+  border-radius: var(--bp-radius-md) !important;
+  box-shadow: var(--bp-shadow-card);
+}
+
+.notifications-page__summary-card {
+  flex: 1 1 calc(var(--bp-space-6) * 5);
+}
+
+.notifications-page__summary-value {
+  display: block;
+  margin-top: var(--bp-space-2);
+}
+
+.notifications-page__list-card .ant-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-4);
+}
+
+.notifications-page__list-header,
+.notifications-page__item-row {
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.notifications-page__list,
+.notifications-page__loading {
+  border-top: 1px solid var(--bp-color-border-soft);
+  padding-top: var(--bp-space-4);
+}
+
+.notifications-page__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bp-space-3);
+}
+
+.notifications-page__item {
+  align-items: flex-start;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.84) 0%, var(--bp-color-bg-card-alt) 100%);
+  border: 1px solid var(--bp-color-border-soft);
+  border-radius: var(--bp-radius-sm);
+  gap: var(--bp-space-4);
+  justify-content: space-between;
+  padding: var(--bp-space-4);
+  width: 100%;
+}
+
+.notifications-page__item--unread {
+  border-color: var(--bp-color-brand-border-soft);
+  box-shadow: inset calc(var(--bp-space-1) * -1) 0 0 var(--bp-color-brand);
+}
+
+.notifications-page__item-main {
+  gap: var(--bp-space-3);
+  min-width: 0;
+}
+
+.notifications-page__item-icon {
+  align-items: center;
+  border-radius: 999px;
+  display: inline-flex;
+  flex-shrink: 0;
+  justify-content: center;
+  min-height: calc(var(--bp-space-4) + var(--bp-space-4));
+  min-width: calc(var(--bp-space-4) + var(--bp-space-4));
+}
+
+.notifications-page__item-icon--info,
+.notifications-page__item-icon--success {
+  background: var(--bp-color-brand-soft);
+  color: var(--bp-color-brand-strong);
+}
+
+.notifications-page__item-icon--warning {
+  background: var(--bp-color-warning-soft);
+  color: var(--bp-color-warning);
+}
+
+.notifications-page__item-icon--error {
+  background: var(--bp-color-danger-soft);
+  color: var(--bp-color-danger);
+}
+
+.notifications-page__item-copy {
+  gap: var(--bp-space-2);
+  min-width: 0;
+}
+
+.notifications-page__item-actions {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+  .notifications-page__hero,
+  .notifications-page__list-header,
+  .notifications-page__item,
+  .notifications-page__item-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .notifications-page__hero-actions,
+  .notifications-page__item-actions {
+    width: 100%;
+  }
+
+  .notifications-page__hero-actions .ant-btn,
+  .notifications-page__item-actions .ant-btn {
+    width: 100%;
+  }
+}

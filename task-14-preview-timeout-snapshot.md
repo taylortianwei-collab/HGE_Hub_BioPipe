@@ -1,0 +1,207 @@
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - complementary:
+      - generic:
+        - generic [ref=e5]:
+          - heading "BioPipe LIMS" [level=4]
+          - text: Control Center
+        - menu:
+          - menuitem "apartment Pipeline Management":
+            - img "apartment" [ref=e6] [cursor=pointer]:
+              - img [ref=e7]
+            - link "Pipeline Management" [ref=e10] [cursor=pointer]:
+              - /url: /pipelines
+          - menuitem "dashboard Task Monitor":
+            - img "dashboard" [ref=e11] [cursor=pointer]:
+              - img [ref=e12]
+            - link "Task Monitor" [ref=e15] [cursor=pointer]:
+              - /url: /monitor
+          - menuitem "folder-open Project Management":
+            - img "folder-open" [ref=e16] [cursor=pointer]:
+              - img [ref=e17]
+            - link "Project Management" [ref=e20] [cursor=pointer]:
+              - /url: /projects
+          - menuitem "tool Tools":
+            - img "tool" [ref=e21] [cursor=pointer]:
+              - img [ref=e22]
+            - link "Tools" [ref=e25] [cursor=pointer]:
+              - /url: /tools
+      - img "bars" [ref=e27] [cursor=pointer]:
+        - img [ref=e28]
+    - generic [ref=e30]:
+      - banner [ref=e31]:
+        - heading "Pipeline Management" [level=4] [ref=e32]
+      - main [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - heading "Pipeline Management" [level=2] [ref=e37]
+              - generic [ref=e38]: Import licensed pipelines, review balance health, and jump straight into the analysis workspace when a pipeline is ready to run.
+            - generic [ref=e39]:
+              - button "key Import License" [ref=e40] [cursor=pointer]:
+                - img "key" [ref=e42]:
+                  - img [ref=e43]
+                - generic [ref=e45]: Import License
+              - button "upload Import Pipeline" [ref=e46] [cursor=pointer]:
+                - img "upload" [ref=e48]:
+                  - img [ref=e49]
+                - generic [ref=e51]: Import Pipeline
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - img "apartment" [ref=e74]:
+                  - img [ref=e75]
+                - generic [ref=e77]:
+                  - heading "Dog gut microbiome profiling pipeline" [level=4] [ref=e78]
+                  - code [ref=e80]: mngs_m4_h3_dog
+              - generic [ref=e81]:
+                - generic [ref=e82]:
+                  - generic [ref=e83]: Abbreviation
+                  - strong [ref=e85]: GTD
+                - generic [ref=e86]:
+                  - generic [ref=e87]: Version
+                  - strong [ref=e89]: 1.0.0
+              - generic [ref=e90]:
+                - generic [ref=e91]:
+                  - strong [ref=e93]: License balance
+                  - strong [ref=e95]: 123/123
+                - progressbar [ref=e96]
+                - generic [ref=e100]:
+                  - generic [ref=e101]: mNGS
+                  - generic [ref=e102]: Active
+            - list [ref=e103]:
+              - listitem [ref=e104]:
+                - button "play-circle Analysis" [ref=e106] [cursor=pointer]:
+                  - img "play-circle" [ref=e108]:
+                    - img [ref=e109]
+                  - generic [ref=e112]: Analysis
+              - listitem [ref=e113]:
+                - button "Top Up" [ref=e115] [cursor=pointer]:
+                  - generic [ref=e116]: Top Up
+              - listitem [ref=e117]:
+                - button "Delete" [ref=e119] [cursor=pointer]:
+                  - generic [ref=e120]: Delete
+  - generic [ref=e127]:
+    - dialog "Analysis Trigger":
+      - generic [ref=e128]:
+        - button "Close" [ref=e129] [cursor=pointer]:
+          - generic "Close" [ref=e130]:
+            - img "close" [ref=e131]:
+              - img [ref=e132]
+        - generic [ref=e135]: Analysis Trigger
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - generic [ref=e140]:
+              - generic [ref=e142]: "1"
+              - generic [ref=e145]: Inputs
+            - generic [ref=e148]:
+              - generic [ref=e150]: "2"
+              - generic [ref=e153]: Preview & Proceed
+          - alert [ref=e154]:
+            - img "close-circle" [ref=e156]:
+              - img [ref=e157]
+            - generic [ref=e160]: "Missing required columns: sample_id, fastq_1, fastq_2"
+          - alert [ref=e161]:
+            - img "info-circle" [ref=e163]:
+              - img [ref=e164]
+            - generic [ref=e167]: Pipeline locked to Dog gut microbiome profiling pipeline
+          - generic [ref=e168]:
+            - generic [ref=e169]:
+              - generic [ref=e171]:
+                - generic "Sample file" [ref=e173]
+                - generic [ref=e177]:
+                  - 'button "upload Upload sample file Supported formats: .tsv, .csv, .json, .xlsx" [ref=e179] [cursor=pointer]':
+                    - generic [ref=e180]:
+                      - paragraph [ref=e181]:
+                        - img "upload" [ref=e182]:
+                          - img [ref=e183]
+                      - strong [ref=e186]: Upload sample file
+                      - generic [ref=e187]: "Supported formats: .tsv, .csv, .json, .xlsx"
+                  - generic [ref=e190]:
+                    - img "paper-clip" [ref=e192]:
+                      - img [ref=e193]
+                    - generic "test.tsv" [ref=e195]
+                    - button "delete" [ref=e197] [cursor=pointer]:
+                      - img "delete" [ref=e199]:
+                        - img [ref=e200]
+              - generic [ref=e203]:
+                - generic "Output directory" [ref=e205]: "* Output directory"
+                - textbox "* Output directory" [ref=e209]:
+                  - /placeholder: /tmp/test_output
+                  - text: /tmp/biopipe-ui-qa-output
+              - generic [ref=e211]:
+                - generic "SIF path" [ref=e213]: "* SIF path"
+                - textbox "* SIF path" [ref=e217]:
+                  - /placeholder: /path/to/pipeline.sif
+                  - text: /tmp/biopipe-ui-qa.sif
+              - generic [ref=e219]:
+                - generic "Profile" [ref=e221]
+                - textbox "Profile" [ref=e225]:
+                  - /placeholder: local
+                  - text: local
+            - generic [ref=e226]:
+              - generic [ref=e227]:
+                - strong [ref=e229]: Runtime parameters
+                - generic [ref=e230]: Configure values as plain text or valid JSON.
+              - generic [ref=e231]:
+                - textbox "Parameter key param-1773915853146-0p50ea68" [ref=e232]:
+                  - /placeholder: threads
+                  - text: amr_db
+                - textbox "Parameter value param-1773915853146-0p50ea68" [ref=e233]:
+                  - /placeholder: "8"
+                  - text: /path/to/db/amrfinderplus
+                - button "Remove" [ref=e234] [cursor=pointer]:
+                  - generic [ref=e235]: Remove
+              - generic [ref=e236]:
+                - textbox "Parameter key param-1773915853146-65b0few0" [ref=e237]:
+                  - /placeholder: threads
+                  - text: host_index
+                - textbox "Parameter value param-1773915853146-65b0few0" [ref=e238]:
+                  - /placeholder: "8"
+                  - text: /path/to/host
+                - button "Remove" [ref=e239] [cursor=pointer]:
+                  - generic [ref=e240]: Remove
+              - generic [ref=e241]:
+                - textbox "Parameter key param-1773915853146-42biiq7o" [ref=e242]:
+                  - /placeholder: threads
+                  - text: humann_db_nt
+                - textbox "Parameter value param-1773915853146-42biiq7o" [ref=e243]:
+                  - /placeholder: "8"
+                  - text: /path/to/db/nt
+                - button "Remove" [ref=e244] [cursor=pointer]:
+                  - generic [ref=e245]: Remove
+              - generic [ref=e246]:
+                - textbox "Parameter key param-1773915853146-po2hn0wh" [ref=e247]:
+                  - /placeholder: threads
+                  - text: humann_db_pt
+                - textbox "Parameter value param-1773915853146-po2hn0wh" [ref=e248]:
+                  - /placeholder: "8"
+                  - text: /path/to/db/pt
+                - button "Remove" [ref=e249] [cursor=pointer]:
+                  - generic [ref=e250]: Remove
+              - generic [ref=e251]:
+                - textbox "Parameter key param-1773915853146-cpsxkli1" [ref=e252]:
+                  - /placeholder: threads
+                  - text: metaphlan_db
+                - textbox "Parameter value param-1773915853146-cpsxkli1" [ref=e253]:
+                  - /placeholder: "8"
+                  - text: /path/to/db/metaphlan4
+                - button "Remove" [ref=e254] [cursor=pointer]:
+                  - generic [ref=e255]: Remove
+              - button "plus Add parameter" [ref=e256] [cursor=pointer]:
+                - img "plus" [ref=e258]:
+                  - img [ref=e259]
+                - generic [ref=e262]: Add parameter
+            - generic [ref=e263]:
+              - generic [ref=e264]:
+                - strong [ref=e266]: Additional settings
+                - generic [ref=e267]: Configure values as plain text or valid JSON.
+              - generic [ref=e268]: No additional settings loaded yet.
+              - button "plus Add setting" [ref=e269] [cursor=pointer]:
+                - img "plus" [ref=e271]:
+                  - img [ref=e272]
+                - generic [ref=e275]: Add setting
+            - button "eye Preview" [active] [ref=e277] [cursor=pointer]:
+              - img "eye" [ref=e279]:
+                - img [ref=e280]
+              - generic [ref=e282]: Preview

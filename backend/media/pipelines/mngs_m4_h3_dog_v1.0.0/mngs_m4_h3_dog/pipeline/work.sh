@@ -1,0 +1,15 @@
+/share/Data01/tianwei/00_Bin/nextflow run main.nf \
+    -profile local \
+    -resume \
+    -with-report \
+    -with-trace \
+    -bg \
+    --outdir test_out_20251114 \
+    -work-dir tmp \
+    --sif mnt/c/Users/user/Documents/trae_projects/mNGS_v6/mNGS.sif \
+    --host_index /share/Data01/tianwei/02_Database/00_metagenome_HealthEcho/03_Data_Analysis/GRCh38_noalt_bowtie2/GRCh38_noalt_as \
+    --humann_db_nt /share/Data01/tianwei/02_Database/00_metagenome_HealthEcho/03_Data_Analysis/chocophlan \
+    --humann_db_pt /share/Data01/tianwei/02_Database/00_metagenome_HealthEcho/03_Data_Analysis/uniref \
+    --metaphlan_db /share/Data01/tianwei/02_Database/00_metagenome_HealthEcho/03_Data_Analysis/metaphlan4 \
+    --amr_db /share/Data01/tianwei/02_Database/AMRDB_202501102/amrfinderplus/data/2025-07-16.1 \
+    --samplesheet test.tsv > test.log

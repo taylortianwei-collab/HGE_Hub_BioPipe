@@ -1,0 +1,91 @@
+# =========================
+# Basic identity
+# =========================
+id: mngs_m4_h3_dog
+name: Dog gut microbiome profiling pipeline
+abbreviation: GTD
+version: 1.0.0
+
+vendor: Health GenEcho (HGE)
+homepage: https://healthgenecho.com.au
+contact:
+  name: Health GenEcho (HGE)
+  email: support@healthgenecho.com.au
+
+# =========================
+# Description (for frontend display)
+# =========================
+description: >
+  Taxonomic and functional profiling pipeline based on
+  MetaPhlAn 4 and HUMAnN 3.
+
+category: mNGS
+
+# =========================
+# Execution model
+# =========================
+engine:
+  type: nextflow
+  entry: pipeline/main.nf
+
+# =========================
+# Compute requirements
+# =========================
+compute:
+  runtime: apptainer
+  image: mNGS.sif
+  image_checksum: sha256:REPLACE_ME
+  image_size_mb: 1200
+
+# =========================
+# License & compliance
+# =========================
+license:
+  required: true
+  initiate: 123
+  usage_scope: commercial
+  activation: offline
+  enforcement: frontend
+
+# =========================
+# Capabilities (semantic, not technical)
+# =========================
+capabilities:
+  - taxonomic_profiling
+  - functional_profiling
+
+# =========================
+# Compatibility
+# =========================
+compatibility:
+  os:
+    - linux
+  arch:
+    - x86_64
+
+# =========================
+# Package metadata
+# =========================
+package:
+  format: tar.gz
+  includes_container: true
+
+# =========================
+# Input sample TSV
+# =========================
+TSV:
+  sample_id
+  fastq1
+  fastq2
+
+# =========================
+# default parameters
+# =========================
+defaults:
+  profile: local
+  params:
+    host_index: /path/to/host
+    humann_db_nt: /path/to/db/nt
+    humann_db_pt: /path/to/db/pt
+    metaphlan_db: /path/to/db/metaphlan4
+    amr_db: /path/to/db/amrfinderplus
